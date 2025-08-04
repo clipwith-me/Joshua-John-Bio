@@ -1,0 +1,102 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+    list-style-type: none;
+    text-decoration: none;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    color: rgb(129, 23, 37);
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+header h1 {
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+nav ul {
+    display: flex;
+    font-size: 1.5rem;
+    gap: 20px;
+    color: black;
+}
+nav ul li a {
+    color: black;
+    transition: color 0.3s ease;
+}
+nav ul li a:hover {
+    color: rgb(129, 23, 37);
+}
+h1 {
+    text-align: center;
+    font-size: 3rem;
+    margin-top: 2rem;
+    color: rgb(129, 23, 37);
+}
+.stage1{
+    align-items: center;
+    width: 50%;
+    height: 60vh;
+    border: 2px solid rgb(129, 23, 37);
+    justify-items: center;
+    display: flex;
+    flex-direction: column;
+    margin-top: 8rem;
+    margin-left: 20rem;
+      
+}
+.profile-image1 {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+.profile-image {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+article {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 1.5rem;
+    color: rgb(129, 23, 37);
+    margin-top: 2rem;
+    width: 100%;
+}
+.quote h2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: rgb(129, 23, 37);
+    width: 60%;
+    height: 20rem;
+    margin-bottom: 20px;
+    color: white;
+}
+.quote-image{
+    width: 50%;
+    height: 20rem;
+    object-fit: inherit;
+    margin-bottom: 20px;
+}
+footer {
+    background-color: rgb(129, 23, 37);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
